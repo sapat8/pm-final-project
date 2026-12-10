@@ -19,3 +19,5 @@ B6 - to support the driver i route changes and compliance flags which would spee
 - **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** B1 & B6
 - **What I cut, and the “no” I’m protecting the scope from:** B4, B7, B8
 - **Prototype/roadmap screenshot link (paste into your deliverables):** C:/Users/SAPAT8/OneDrive - IKEA/Notebooks/workspace/feature-roadmap-m4.html
+
+file:///C:/Users/SAPAT8/OneDrive%20-%20IKEA/Notebooks/workspace/velocity-prototype.html
