@@ -3,7 +3,7 @@
 ## Your strategic anchors
 - **Persona (M2), who are you solving for?:** Diego the driver
 - **Primary success metric (M3), your leading indicator:** In-App Delivery Completion Rate
-- **Moment of misery (M2), the specific friction blocking the goal:** at a rainy doorstep with a package in one hand, he has to tap through three screens to mark a delivery, so he texts his dispatcher and the system of record never sees the event
+- **Moment of misery (M2), the specific friction blocking the goal:** At a rainy doorstep with a package in one hand, he has to tap through three screens to mark a delivery, so he texts his dispatcher and the system of record never sees the event
 - **Guardrail metric (M3), what must not drop or break:** Core Feature Daily Active Use (Dispatch Board, Route Optimizer, Compliance Checklist)
 
 ## Scan the backlog & set a human baseline
@@ -11,7 +11,7 @@
 B6 - to support the driver i route changes and compliance flags which would speed up the driver in general
 
 ## Audit, override & decide
-- **Where did you override the AI? (feature + old vs. new score + why):** no override needed
+- **Where did you override the AI? (feature + old vs. new score + why):** no override needed but i would like to have a map for the driver to see the location, the possibility once one task is completed it goes to the next task, the company name on the top of the app with the drivers avatar and an easy to use UI
 - **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** no it had the same value
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** no
 
